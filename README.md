@@ -17,5 +17,8 @@ The method uses:
 - Evidential risk modeling
 
 ---
+The result can be vizualized as:
+<img src="https://github.com/manasnag4810/symdiffnet1/blob/main/result_vizual.png" width="400">
+
 
 ## Repository Structure
